@@ -1,0 +1,2 @@
+# assets
+MAJI public assets
